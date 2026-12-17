@@ -1,0 +1,21 @@
+theme = Catppuccin Mocha
+font-family = JetBrainsMono Nerd Font
+font-size = 12
+
+background-opacity = 0.85
+
+# Every terminal opens (or re-attaches to) a tmux session named "main"
+command = tmux new-session -A -s main
+
+# Keep Ghostty alive in the background so the quick terminal can toggle
+quit-after-last-window-closed = false
+gtk-single-instance = true
+
+# Quick (drop-down) terminal
+quick-terminal-position = top
+quick-terminal-size = 45%
+quick-terminal-autohide = false
+
+window-padding-x = 8
+window-padding-y = 6
+confirm-close-surface = false
